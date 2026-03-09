@@ -1,0 +1,9 @@
+pyaudio
+keyboard
+requests
+pyautogui
+pyperclip
+fastapi
+openai-whisper
+uvicorn
+python-multipart
